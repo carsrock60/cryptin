@@ -1,2 +1,2 @@
 # cryptin
-An ultra secure password app.
+An ultra secure encryption app.
